@@ -25,9 +25,7 @@ This repository worked with tabular, vector, and raster GIS data using Python. W
 In this module we learned about containerized Python environments, used pandas and GeoPandas to work with data, and used Rasterio in raster analysis.  
 
 ## How to View / Run
-- Link to GitHub Pages site: https://github.com/Thompson-Anita/gist604b-python-fa26/tree/main
-- How to run a Python script
-
+- View completed note books at GitHub Pages site: https://github.com/Thompson-Anita/gist604b-python-fa26/tree/main
 
 ## Repository Structure
     .
