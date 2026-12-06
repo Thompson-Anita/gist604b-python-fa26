@@ -1,9 +1,35 @@
 # GIST 604B – Python for GIS
 
-Repository for working with tabular, vector, and raster GIS data using Python.
+# Python for GIS
+
+**Student:** Anita Thompson
+
+**Course:** GIST 604B – Open Source GIS
+
+**Module:** M3 Python GIS & Containerization
+
+**University of Arizona**
+
+## Project Description
+This repository worked with tabular, vector, and raster GIS data using Python. We used pandas, GeoPandas and explored using Jupyter notebooks.  
+
+## Tools and Technologies
+- Python
+- pandas (tabular data analysis)
+- GeoPandas (vector spatial data)
+- Rasterio (raster processing)
+- Jupyter notebooks
+- GitHub Codespaces
+
+## What I Did
+In this module we learned about containerized Python environments, used pandas and GeoPandas to work with data, and used Rasterio in raster analysis.  
+
+## How to View / Run
+- Link to GitHub Pages site: https://github.com/Thompson-Anita/gist604b-python-fa26/tree/main
+- How to run a Python script
+
 
 ## Repository Structure
-
     .
     ├── README.md
     ├── .devcontainer
